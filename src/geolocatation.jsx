@@ -8,8 +8,8 @@ function Main() {
     const zoom = 16;
     const defaultSrc = "https://www.openstreetmap.org/export/embed.html?bbox=3.4936523437500004%2C59.355596110016315%2C50.73486328125001%2C69.88501003874241&amp;layer=mapnik";
     let src = defaultSrc
-    const bigMapHref = coords
     let locationTapa = ""
+    const bigMapHref = coords
         ? `https://www.openstreetmap.org/?mlat=${coords.lat}&mlon=${coords.lon}#map=${zoom}/${coords.lat}/${coords.lon}`
         : "https://www.openstreetmap.org/?#map=6/64.74/23.47";
     useEffect(() => {
